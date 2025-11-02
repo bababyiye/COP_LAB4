@@ -1,0 +1,14 @@
+.resultsContainer {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #f4a261;
+    margin-bottom: 15px;
+}
+
+.message {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
